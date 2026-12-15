@@ -1,0 +1,17 @@
+{
+  "post": "<platform>-<slug>",
+  "plataforma": "youtube | tiktok | instagram | facebook | linkedin | x",
+  "bufferChannelId": null,
+  "bufferPostId": null,
+  "estado": "borrador-local",
+  "fechaPublicacion": "YYYY-MM-DD",
+  "modo": "customScheduled",
+  "dueAt": "YYYY-MM-DDTHH:MM:00-05:00",
+  "serie": "The Fall | Inside the Model | The Decision | Versus",
+  "formato": "short | long | carousel | community",
+  "videoLargoOrigen": "YYYYMMDD_<tema>",
+  "ids": { "hook": "HC00", "cuerpo": "BC00", "cierre": "CT00" },
+  "variante": null,
+  "media": ["tfv_<platform>_<type>_<YYYYMMDD>_<slug>_01.mp4"],
+  "alt": []
+}
